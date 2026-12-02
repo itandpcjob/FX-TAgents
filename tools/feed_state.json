@@ -1,12 +1,9 @@
 {
- "lagarde|2026-11-30": {
+ "ism_mfg|2026-12-01": {
   "stage": "waiting"
  },
- "ism_mfg|2026-12-01": {
-  "stage": "preview"
- },
  "jolts|2026-12-01": {
-  "stage": "preview"
+  "stage": "waiting"
  },
  "lagarde|2026-12-02": {
   "stage": "preview"
