@@ -1,14 +1,7 @@
 {
- "lagarde|2026-12-03": {
-  "stage": "waiting"
- },
- "claims|2026-12-03": {
-  "stage": "waiting"
- },
- "ism_svc|2026-12-03": {
-  "stage": "waiting"
- },
  "nfp|2026-12-04": {
-  "stage": "preview"
+  "stage": "result",
+  "result_ts": "2026-12-05T00:59:32.738406+09:00",
+  "detail": "实际-6K, 预期92K, 前值165K。"
  }
 }
