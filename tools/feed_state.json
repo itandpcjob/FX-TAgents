@@ -1,15 +1,12 @@
 {
- "adp|2026-12-02": {
-  "stage": "waiting"
- },
  "lagarde|2026-12-03": {
   "stage": "waiting"
  },
  "claims|2026-12-03": {
-  "stage": "preview"
+  "stage": "waiting"
  },
  "ism_svc|2026-12-03": {
-  "stage": "preview"
+  "stage": "waiting"
  },
  "nfp|2026-12-04": {
   "stage": "preview"
