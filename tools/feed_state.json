@@ -1,1 +1,20 @@
-{}
+{
+ "bailey|2026-12-07": {
+  "stage": "preview"
+ },
+ "gdp_jp_f|2026-12-07": {
+  "stage": "preview"
+ },
+ "lagarde|2026-12-09": {
+  "stage": "preview"
+ },
+ "fomc|2026-12-09": {
+  "stage": "preview"
+ },
+ "cpi|2026-12-10": {
+  "stage": "preview"
+ },
+ "claims|2026-12-10": {
+  "stage": "preview"
+ }
+}
