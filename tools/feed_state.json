@@ -3,9 +3,7 @@
   "stage": "waiting"
  },
  "fomc|2026-12-09": {
-  "stage": "result",
-  "result_ts": "2026-12-10T04:21:32.747297+09:00",
-  "detail": "实际4.00%, 预期4.25%, 前值4.00%。"
+  "stage": "done"
  },
  "cpi|2026-12-10": {
   "stage": "preview"
