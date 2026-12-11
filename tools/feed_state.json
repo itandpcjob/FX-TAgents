@@ -1,14 +1,8 @@
 {
- "lagarde|2026-12-09": {
+ "cpi|2026-12-10": {
   "stage": "waiting"
  },
- "fomc|2026-12-09": {
-  "stage": "done"
- },
- "cpi|2026-12-10": {
-  "stage": "preview"
- },
  "claims|2026-12-10": {
-  "stage": "preview"
+  "stage": "waiting"
  }
 }
