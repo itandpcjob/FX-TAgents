@@ -1,9 +1,9 @@
 {
  "gdp|2026-12-23": {
-  "stage": "preview"
+  "stage": "waiting"
  },
- "claims|2026-12-24": {
-  "stage": "preview"
+ "claims|2026-12-23": {
+  "stage": "waiting"
  },
  "tokyo_cpi|2026-12-24": {
   "stage": "preview"
