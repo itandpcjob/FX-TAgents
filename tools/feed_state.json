@@ -1,8 +1,7 @@
 {
- "fomc_minutes|2026-12-30": {
-  "stage": "waiting"
- },
  "claims|2026-12-31": {
-  "stage": "preview"
+  "stage": "result",
+  "result_ts": "2027-01-01T04:27:48.017039+09:00",
+  "detail": "实际188K, 预期188K, 前值181K。"
  }
 }
